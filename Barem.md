@@ -1,4 +1,4 @@
- - user stories (minim 10), backlog creation **aici (https://github.com/buciuMT/Htrack/wiki/UserStories)**
+ - user stories (minim 10), backlog creation **[aici](https://github.com/buciuMT/Htrack/wiki/UserStories)**
  - diagrame (d. ex. diagrame UML, workflow)
  - source control cu git (branch creation, merge/rebase, pull requests, minim 10 commits)
  - teste automate
