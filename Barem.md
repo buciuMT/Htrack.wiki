@@ -2,7 +2,7 @@
  - diagrame (d. ex. diagrame UML, workflow)
  - source control cu git (branch creation, merge/rebase, pull requests, minim 10 commits)
  - teste automate
- - raportare bug si rezolvare cu pull request
+ - raportare bug si rezolvare cu pull request: Issues **[#1](https://github.com/buciuMT/Htrack/issues/1)**, **[#3](https://github.com/buciuMT/Htrack/issues/3)**, **[#4](https://github.com/buciuMT/Htrack/issues/4)**
  - comentarii cod si respectarea code standards
  - design patterns
  - prompt engineering: documentarea folosirii toolurilor de AI in timpul dezvoltarii software (d. ex. GitHub Copilot, chatGPT, Microsoft Copilot)
